@@ -1,0 +1,5 @@
+This product uses the TMDB API but is not endorsed or certified by TMDB.
+
+Movie names, years and pictures come from The Movie Database (TMDB), https://www.themoviedb.org.
+They are used under TMDB's API Terms of Use: https://www.themoviedb.org/api-terms-of-use
+RIPKILN asks TMDB only for the movie that matches the disc in the drive, with the user's own TMDB key.
