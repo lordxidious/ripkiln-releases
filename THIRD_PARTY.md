@@ -4,7 +4,7 @@ RIPKILN is freeware ([LICENSE](LICENSE)). The .exe carries the parts below. Thei
 
 | PART | VERSION | LICENSE | NOTICE |
 |---|---|---|---|
-| RIPKILN | 0.1.23 | FREEWARE | Copyright © 2026 David Fisk |
+| RIPKILN | 0.1.24 | FREEWARE | Copyright © 2026 David Fisk |
 | Python |  | PSF-2.0 |  |
 | OpenSSL (in Python) |  | Apache-2.0 |  |
 | libffi (in Python) |  | MIT | Copyright (c) 1996-2022 Anthony Green, Red Hat, Inc and others |
